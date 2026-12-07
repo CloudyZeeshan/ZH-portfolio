@@ -9,7 +9,7 @@ export default function Introduction() {
       </div>
       <div className="flex flex-col-reverse md:flex-row justify-around w-full gap-10 z-10">
         <div className="flex-1 max-w-3xl text-center md:text-left">
-          <h1 className="text-2xl md:text-4xl font-semibold mb-4">Hello! I&apos;m Zeeshan Haider</h1>
+          <h1 className="text-2xl md:text-4xl font-semibold mb-4">Hello! I&apos;m Cloudy Zeeshan</h1>
           <p className="text-base md:text-xl leading-relaxed mb-2">
             I&apos;m a dedicated web developer specializing in crafting dynamic, responsive, and engaging websites. With a keen eye for detail and a commitment to quality, I aim to deliver user-centered digital experiences that not only look great but also perform efficiently.
           </p>
